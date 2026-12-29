@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internal Audit Training Certificate — Ye Kyaw Tun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="{{ url_for('home') }}" class="nav-logo">Ye Kyaw Tun</a>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}" class="active">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="page-hero">
+  <h1>Internal Audit Training Certificate</h1>
+  <p>ISO 9001:2015 &amp; ISO 14001:2015 Internal Audit Training</p>
+</div>
+<div class="cert-detail-section">
+  <div class="cert-detail-grid fade-in">
+    <div class="cert-detail-img" data-lightbox>
+      <img src="/static/images/Internal-Auditing.jpg" alt="Internal Audit Training Certificate">
+    </div>
+    <div class="cert-detail-content">
+      <h3>Training Course Outline</h3>
+      <p>While working at UPG – Paint &amp; Coating Co., Ltd, I attended the ISO 9001:2015 &amp; ISO 14001:2015 Internal Audit Training course offered by <a href="http://visualogic.com.my/" target="_blank" rel="noopener">VISUALOGIC</a> as an in-house training.</p>
+      <p>VISUALOGIC is an ISO 9001:2008 certified organisation established in 1995, providing a range of IT and training services to meet clients' diverse requirements. Course outlines are as follows:</p>
+      <ul class="cert-detail-list">
+        <li>Introduction to ISO 9001:2015 &amp; ISO 14001:2015 Standards</li>
+        <li>Internal Auditing Principles</li>
+        <li>Reporting and Follow-Up</li>
+        <li>Practical Exercises and Case Studies</li>
+      </ul>
+    </div>
+  </div>
+  <div><a href="{{ url_for('home') }}" class="btn-outline"><i class="fa-solid fa-arrow-left"></i> Back to Home</a></div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true">
+  <button class="lightbox-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <img class="lightbox-img" src="" alt="Certificate">
+</div>
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li><li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li><li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Ye Kyaw Tun.</p>
+  </div>
+</footer>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

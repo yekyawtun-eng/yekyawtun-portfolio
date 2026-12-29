@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ye Kyaw Tun — Mechanical Engineer</title>
+  <meta name="description" content="Portfolio of Ye Kyaw Tun, Mechanical Engineer with 7+ years of experience in machinery installation, commissioning, maintenance, and HSE management.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css')}}">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PNBBM0PGMN"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PNBBM0PGMN');</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="{{ url_for('home') }}" class="nav-logo">Ye Kyaw Tun</a>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}" class="active">Home</a></li>
+      <li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <div class="hero">
+    <div class="hero-content fade-in">
+      <span class="hero-tag">Welcome to my Portfolio</span>
+      <h1 class="hero-title">
+        Hello, I'm <span class="name">Ye Kyaw Tun</span>
+        <span class="role typing-text">Mechanical Engineer</span>
+      </h1>
+      <p class="hero-desc">
+        Welcome to my portfolio! Explore my featured engineering projects, M&E design work, and professional background in mechanical systems and site execution.
+      </p>
+      <div class="hero-btns">
+        <a href="mailto:uyekyawtun@gmail.com" class="btn-primary">
+          <i class="fa-regular fa-envelope"></i> Contact Me
+        </a>
+      </div>
+    </div>
+    <div class="hero-img-wrap fade-in">
+      <img src="{{ url_for('static', filename='images/profile.png') }}" alt="Ye Kyaw Tun Profile Picture" class="hero-img">
+    </div>
+  </div>
+</header>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div>
+      <div class="stat-num" data-target="9" data-suffix="+">0+</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div>
+      <div class="stat-num" data-target="5" data-suffix="">0</div>
+      <div class="stat-label">Companies</div>
+    </div>
+    <div>
+      <div class="stat-num" data-target="6" data-suffix="+">0+</div>
+      <div class="stat-label">Certifications</div>
+    </div>
+    <div>
+      <div class="stat-num" data-target="20" data-suffix="+">0+</div>
+      <div class="stat-label">Projects Completed</div>
+    </div>
+  </div>
+</div>
+
+<!-- PROFESSIONAL SUMMARY -->
+<section class="summary-section">
+  <div class="section-inner">
+    <span class="section-tag">Overview</span>
+    <h2 class="section-title">Professional <span>Summary</span></h2>
+    <div class="section-line"></div>
+    <div class="fade-in">
+      <p class="summary-text">
+        Results-driven Mechanical Engineer with over 7 years of engineering experience, currently based in Japan specializing in elevator & escalator modernization, equipment renewal, and site coordination. Proven track record in preparing technical documentation, updating 2D/3D CAD drawings, and conducting root-cause troubleshooting to minimize system downtime.
+      </p>
+      <p class="summary-text">
+        Currently actively expanding technical capabilities into BIM/MEP modeling (Revit), alongside developing practical web tools using Python, Flask, and cloud VPS deployment.Further exploring PyModbus and MQTT protocols to support Industrial IoT (IIoT) and equipment automation.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp-section">
+  <div class="section-inner">
+    <span class="section-tag">Career History</span>
+    <h2 class="section-title">Professional <span>Experience</span></h2>
+    <div class="section-line"></div>
+
+    <div class="timeline">
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <span class="timeline-period">Mar 2026 — Present</span>
+        <h3 class="timeline-role">Elevator Engineer</h3>
+        <p class="timeline-company">
+          <a>Gonda Industrial Co., Ltd.</a> — Hyogo, Japan
+        </p>
+        <ul class="timeline-list">
+          <li><b>Elevator Modernization & System Upgrades:</b>Execution of full-scale elevator modernization projects, replacing legacy mechanical and electrical components with modern, high-efficiency systems. </li>
+          <li><b>Drive Machine & Gear Replacement:</b>Full replacement of worn-out drive machines and internal gears, followed by precision mechanical alignment to ensure smooth torque transmission, low vibration, and maximum operating safety.
+ </li>
+          <li><b>Control Panel & Electrical Integration:</b>Installation and wiring of modern elevator control panels, integrating updated drive systems and safety logic.</li>
+          <li><b>Hoisting & Governor Rope Replacement:</b>Precision installation and tension adjustment of main traction ropes and overspeed governor rope systems. </li>
+          <li><b>Safety System Renewal:</b>Upgrading, testing, and calibrating critical safety switches, governors, and emergency braking components in compliance with safety regulations. </li>
+          <li><b>Commissioning & Testing:</b>Performing mechanical alignment, load testing, and system diagnostics post-installation to guarantee seamless, reliable operation. </li>
+          <li><b>Continuous Professional Development:</b>Actively utilizes technical downtime to self-study Japanese language, site documentation, and technical theory to improve workplace communication and engineering execution. </li>
+        </ul>
+      </div>
+
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <span class="timeline-period">Feb 2021 — Oct 2024</span>
+        <h3 class="timeline-role">Mechanical Engineer</h3>
+        <p class="timeline-company">
+          <a href="https://www.kirineng.co.jp/corporate/global/en_about.html" target="_blank" rel="noopener">
+            Kirin Engineering Co., Ltd.
+          </a> — Yangon, Myanmar
+        </p>
+        <ul class="timeline-list">
+          <li><b>Supervised Machine Installation:</b> Managed supplier teams to ensure all systems, equipment, and components were installed correctly and met specifications, including piping welding inspection and pressure tests.</li>
+          <li><b>Participated in Commissioning:</b> Coordinated implementation of operation and performance tests to ensure systems operate efficiently and safely.</li>
+          <li><b>Prepared Maintenance Manual:</b> Created check-point manuals for machines to perform regular maintenance and minimize downtime.</li>
+          <li><b>Prepared Scope of Works:</b> Detailed scope of work documents for supplier contracts with clear definitions of deliverables and timelines.</li>
+          <li><b>Updated CAD Drawings:</b> Revised mechanical and electrical CAD drawings to reflect design modifications, improving accuracy and compliance.</li>
+          <li><b>Machine Repairs and Maintenance:</b> Diagnosed and repaired malfunctioning machinery during operational testing.</li>
+          <li><b>Managed Material List:</b> Maintained an accurate material list ensuring timely procurement and availability of resources.</li>
+        </ul>
+      </div>
+
+     
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <span class="timeline-period">Jan 2019 — May 2020</span>
+        <h3 class="timeline-role">HSE Manager</h3>
+        <p class="timeline-company">
+          <a href="https://myanmaritex.com/" target="_blank" rel="noopener">Myanmar I-Tex Garment Co., Ltd</a> — Yangon, Myanmar
+        </p>
+        <ul class="timeline-list">
+          <li><b>Ensured Compliance:</b> Maintained adherence to all relevant HSE laws and certifications including BSCI, WRAP, and OEKO-TEX.</li>
+          <li><b>Key Safety Advisor:</b> Provided expert guidance on safety policies and practices to the Safety Committee.</li>
+          <li><b>Safety Specifications Review:</b> Reviewed and recommended safety specs for new equipment, processes, and materials.</li>
+          <li><b>Incident Investigation:</b> Reported and investigated all incidents including human impact, property damage, and near misses.</li>
+          <li><b>Corrective Actions:</b> Conducted thorough reviews with supervisors and implemented corrective actions.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <span class="timeline-period">Jan 2017 — Nov 2018</span>
+        <h3 class="timeline-role">SHEQ Officer</h3>
+        <p class="timeline-company">
+          <a href="https://www.upgpaint.com/" target="_blank" rel="noopener">UPG Paints &amp; Coating Co., Ltd.</a> — Yangon, Myanmar
+        </p>
+        <ul class="timeline-list">
+          <li><b>Enforced Safety Compliance:</b> Conducted regular inspections across Employee Safety, Process Safety, Environmental Safety, and Distribution Safety.</li>
+          <li><b>Safety Induction Training:</b> Delivered comprehensive safety inductions to contractors and visitors.</li>
+          <li><b>Incident Management:</b> Supervised incident response and submitted detailed reports to management.</li>
+          <li><b>Medical Coordination:</b> Collaborated with Township Health Department for periodic employee medical checkups.</li>
+          <li><b>OHSAS 18001 &amp; ISO 14001:</b> Coordinated implementation of both management systems.</li>
+          <li><b>Hazardous Waste Management:</b> Managed safe disposal of hazardous and non-hazardous waste per regulations.</li>
+          <li><b>Inspection Reporting:</b> Compiled detailed weekly and monthly reports with corrective action recommendations.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot"></div>
+        <span class="timeline-period">Mar 2015 — Jul 2016 </span>
+        <h3 class="timeline-role">Sales Engineer</h3>
+        <p class="timeline-company">
+          <a href="https://osheservices.com/" target="_blank" rel="noopener">
+            WinOSHE Services Co., Ltd.
+          </a> — Yangon, Myanmar
+        </p>
+        <ul class="timeline-list">
+          <li><b>PPE & Safety Product Presentation:</b> Visually presented and introduced personal protective equipment (PPE) and safety solutions to factories and corporate clients through on-site visits.</li>
+          <li><b>Live Product Demonstrations:</b> Conducted live demonstrations of safety gear and PPE equipment to highlight quality, compliance standards, and practical usage. </li>
+          <li><b>Safety Training Coordination:</b> Organized and prepared setup for safety training sessions, including managing attendance lists, training materials, and documentation. </li>
+          <li><b>On-Time Delivery & Logistics:</b> Managed and ensured timely delivery of PPE orders and safety products directly to client facilities.</li>
+         
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION & CERTIFICATIONS -->
+<section class="edu-section">
+  <div class="section-inner">
+    <span class="section-tag">Academic &amp; Professional</span>
+    <h2 class="section-title">Education &amp; <span>Certifications</span></h2>
+    <div class="section-line"></div>
+
+    <div class="edu-grid fade-in">
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="edu-degree">Bachelor of Engineering — Mechanical</div>
+        <div class="edu-school">Government Technological College, Mohnyin</div>
+        <div class="edu-date">Graduated February 2015</div>
+        <a href="{{ url_for('education') }}" class="cert-link" style="margin-top:.85rem;display:inline-block">View All Academic Certificates →</a>
+      </div>
+    </div>
+
+    <h3 style="font-size:1rem;font-weight:700;color:var(--dark);margin:2.5rem 0 1.5rem;letter-spacing:.5px">
+      <i class="fa-solid fa-certificate" style="color:var(--primary);margin-right:.5rem"></i>Certifications
+    </h3>
+    <div class="cert-grid fade-in">
+      <div class="cert-card">
+        <div class="cert-name">Occupational Safety &amp; Health Professional</div>
+        <div class="cert-issuer"><i class="fa-solid fa-calendar-days" style="font-size:.75rem;margin-right:.3rem"></i>OSHAcademy — July 2016</div>
+        <a href="{{ url_for('osha_professional') }}" class="cert-link">View Certificate →</a>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">ISO 9001:2015 &amp; ISO 14001:2015 Internal Audit</div>
+        <div class="cert-issuer"><i class="fa-solid fa-calendar-days" style="font-size:.75rem;margin-right:.3rem"></i>VISUALOGIC — November 2017</div>
+        <a href="{{ url_for('internal_audit_training') }}" class="cert-link">View Certificate →</a>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">Risk Management Training</div>
+        <div class="cert-issuer"><i class="fa-solid fa-calendar-days" style="font-size:.75rem;margin-right:.3rem"></i>FGLLID — November 2019</div>
+        <a href="{{ url_for('osha_rm') }}" class="cert-link">View Certificate →</a>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">Electrical Equipment Control Training</div>
+        <div class="cert-issuer"><i class="fa-solid fa-calendar-days" style="font-size:.75rem;margin-right:.3rem"></i>M&amp;E Engineering Academy — June 2021</div>
+        <a href="{{ url_for('electrical_equipment_control') }}" class="cert-link">View Certificate →</a>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">M&amp;E Working Drawing Training</div>
+        <div class="cert-issuer"><i class="fa-solid fa-calendar-days" style="font-size:.75rem;margin-right:.3rem"></i>SNL Engineering Training Center — October 2023</div>
+        <a href="{{ url_for('m_e_working_drawing_training') }}" class="cert-link">View Certificate →</a>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">M&amp;E Theory, Design Calculation &amp; BIM MEP Modeling</div>
+        <div class="cert-issuer"><i class="fa-solid fa-calendar-days" style="font-size:.75rem;margin-right:.3rem"></i>SG CAD Engineering Training Center — Ongoing</div>
+        <a href="{{ url_for('m_e_theory_design_calculation_revit') }}" class="cert-link">View Certificate →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS & LANGUAGES -->
+<section class="skills-section">
+  <div class="section-inner">
+    <span class="section-tag">Competencies</span>
+    <h2 class="section-title">Skills &amp; <span>Languages</span></h2>
+    <div class="section-line"></div>
+
+    <div class="skills-grid">
+      <div class="fade-in">
+        <div class="skill-group-title">
+          <i class="fa-solid fa-laptop-code" style="color:var(--primary);margin-right:.5rem"></i>Technical Skills
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Microsoft Office</span>
+          </div>
+          <div class="skill-desc">Technical documentation, site reporting, and data management using Word, Excel, and PowerPoint.</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">AutoCAD (2D/3D)</span>
+          </div>
+          <div class="skill-desc">Creating and updating 2D/3D Mechanical & Electrical (M&E) engineering drawings and schematics.</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Revit (BIM/MEP)</span>
+          </div>
+          <div class="skill-desc">Drafting and 3D modeling of M&E services, layout coordination, and generating technical documentation.</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">SolidWorks</span>
+          </div>
+          <div class="skill-desc">3D modeling, assembly design, and mechanical component simulation for engineering projects.</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Python & Web Development</span>
+          </div>
+          <div class="skill-desc">Building web applications using Flask, managing SQLite databases, and deploying on VPS servers.</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Industrial IoT & Automation (Learning)</span>
+          </div>
+          <div class="skill-desc">Exploring PyModbus and MQTT protocols for device-to-cloud communication.</div>
+        </div>
+      </div>
+       
+
+      <div class="fade-in">
+        <div class="skill-group-title">
+          <i class="fa-solid fa-language" style="color:var(--primary);margin-right:.5rem"></i>Languages
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Myanmar (Burmese)</span>
+          </div>
+          <div class="skill-desc">Native / Mother tongue</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">English</span>
+          </div>
+          <div class="skill-desc">Intermediate (Technical reading, documentation & basic workplace communication)</div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-name">Japanese</span>
+          </div>
+          <div class="skill-desc">JLPT N3 Certified (Daily workplace communication & studying for N2)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISUAL HIGHLIGHTS PREVIEW -->
+<section class="gallery-section">
+  <div class="section-inner">
+    <span class="section-tag">Showcase</span>
+    <h2 class="section-title">Experience <span></span></h2>
+    <div class="section-line"></div>
+    <div class="gallery-grid">
+      <div class="gallery-card fade-in">
+        <img src="/static/images/maintenance-1.jpg" alt="Maintenance Work" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Maintenance Work</div>          
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/D-install-1.jpg" alt="Machine Installation" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Machine Installation</div>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/PF-modifi-1.jpg" alt="Machine Modification" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Machine Modification</div>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/do-inspection-03.jpg" alt="Quality Inspection" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Quality Inspection</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="{{ url_for('work_gallery') }}" class="btn-outline">View All Experience →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section">
+  <div class="section-inner">
+    <span class="section-tag">Get In Touch</span>
+    <h2 class="section-title">Contact <span>Information</span></h2>
+    <div class="section-line"></div>
+    <div class="contact-grid fade-in">
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <div>
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Hyogo, Japan</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-value"><a href="mailto:uyekyawtun@gmail.com">uyekyawtun@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+        <div>
+          <div class="contact-label">Phone</div>
+          <div class="contact-value"><a>+81 70 9462 2280</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fa-brands fa-telegram"></i></div>
+        <div>
+          <div class="contact-label">Telegram</div>
+          <div class="contact-value"><a>@uyekyawtun</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+        <div>
+          <div class="contact-label">LinkedIn</div>
+          <div class="contact-value"><a href="https://www.linkedin.com/in/ye-kyaw-tun/" target="_blank" rel="noopener">Ye Kyaw Tun</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+        <div>
+          <div class="contact-label">GitHub Profile</div>
+          <div class="contact-value"><a href="https://github.com/yekyawtun-eng" target="_blank" rel="noopener">yekyawtun-eng</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Ye Kyaw Tun. </p>
+  </div>
+</footer>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>

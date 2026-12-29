@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience — Ye Kyaw Tun</title>
+  <meta name="description" content="Gallery of professional mechanical engineering and HSE project highlights by Ye Kyaw Tun.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PNBBM0PGMN"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PNBBM0PGMN');</script>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="{{ url_for('home') }}" class="nav-logo">Ye Kyaw Tun</a>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}" class="active">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <h1>Experience</h1>
+  <p>Showcase of my field work experiences</p>
+</div>
+
+<!-- Mechanical Engineering Projects -->
+<section>
+  <div class="section-inner">
+    <span class="section-tag">Mechanical Works</span>
+    <h2 class="section-title">Mechanical <span>Engineering Projects</span></h2>
+    <div class="section-line"></div>
+    <div class="gallery-grid">
+      <div class="gallery-card fade-in">
+        <img src="/static/images/frp tank replace-2.jpg" alt="FRP Tank Replacement Work" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">FRP Tank Replacement Work</div>
+          <a href="{{ url_for('frp_tank_replacement') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/conveyor installation-1.jpg" alt="Conveyor Installation" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Conveyor Installation Work</div>
+          <a href="{{ url_for('conveyor_installation') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/motor replace-1.jpg" alt="Motor Replacement" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Motor Replacement</div>
+          <a href="{{ url_for('motor_replacement') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/layout relocation work-1.jpg" alt="Layout Relocation Work" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Layout Relocation Work</div>
+          <a href="{{ url_for('layout_relocation') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/flexible duct cleaning-1.jpg" alt="Flexible Duct Cleaning" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Duct Cleaning Work</div>
+          <a href="{{ url_for('duct_cleaning') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/cip modification-1.jpg" alt="CIP Machine Modification" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">CIP Machine Modification</div>
+          <a href="{{ url_for('cip_machine_modification') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/magnet wheel replacement-1.jpg" alt="Magnet Wheel Replacement" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Magnet Wheel Replacement</div>
+          <a href="{{ url_for('magnet_wheel_replacement') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/chiller and ice-bank installation-1.jpg" alt="Chiller and Ice-Bank Installation" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Chiller &amp; Ice-Bank Installation</div>
+          <a href="{{ url_for('chiller_and_ice_bank_installation') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/D-install-1.jpg" alt="Machine Installation" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Machine Installation</div>
+          <a href="{{ url_for('machine_installation') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/PF-modifi-1.jpg" alt="Machine Modification" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Machine Modification</div>
+          <a href="{{ url_for('machine_modification') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/do-inspection-03.jpg" alt="Quality Inspection" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Quality Inspection</div>
+          <a href="{{ url_for('quality_inspection') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/maintenance-1.jpg" alt="Maintenance Work" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Maintenance Work</div>
+          <a href="{{ url_for('maintenance_work') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HSE & Safety Projects -->
+<section style="background:white;padding-top:1rem">
+  <div class="section-inner">
+    <span class="section-tag">HSE &amp; Safety</span>
+    <h2 class="section-title">Safety &amp; <span>HSE Activities</span></h2>
+    <div class="section-line"></div>
+    <div class="gallery-grid">
+      <div class="gallery-card fade-in">
+        <img src="/static/images/chemical-safety-01.jpg" alt="Chemical Safety Sharing" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Sharing Chemical Safety</div>
+          <a href="{{ url_for('share_chemical_safety') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/fgllid-01.jpg" alt="Inspection by FGLLID" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Inspection by FGLLID</div>
+          <a href="{{ url_for('inspection_by_FGLLID') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/mm-01.jpg" alt="Morning Meeting" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Morning Meeting</div>
+          <a href="{{ url_for('morning_meeting') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+      <div class="gallery-card fade-in">
+        <img src="/static/images/training-01.jpg" alt="Workplace Safety Training" class="gallery-card-img">
+        <div class="gallery-card-body">
+          <div class="gallery-card-title">Workplace Safety Training</div>
+          <a href="{{ url_for('training') }}" class="btn-primary" style="font-size:.82rem;padding:.5rem 1.2rem">See More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Ye Kyaw Tun.</p>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

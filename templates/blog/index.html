@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Ye Kyaw Tun</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body style="display: flex; flex-direction: column; min-height: 100vh; margin: 0;">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="{{ url_for('home') }}" class="nav-logo">Ye Kyaw Tun</a>
+      <ul class="nav-links">
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('education') }}">Education</a></li>
+        <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+        <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+        <li><a href="{{ url_for('blog_list') }}" class="active">Blog</a></li>
+        <li><a href="{{ url_for('personal_information') }}">About</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION (အပေါ်ပိုင်း ခေါင်းစဉ်) -->
+  <div class="page-hero" style="padding-top: calc(var(--nav-h, 80px) + 2rem); text-align: center;">
+    <h1>Ye Kyaw Tun's Log</h1>
+    <p>Articles on Engineering, Automation, and Software Development</p>
+  </div>
+
+  <!-- MAIN CONTENT SECTION (ခေါင်းစဉ်နှင့် Footer ကြား နေရာလွတ်ကို အပြည့်ယူစေရန် flex: 1 သုံးထားပါသည်) -->
+  <main style="flex: 1; max-width: 900px; width: 100%; margin: 0 auto; padding: 2rem 1.5rem;">
+    {% if posts %}
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem;">
+        {% for post in posts %}
+          <article style="background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <span style="font-size: 0.75rem; background: #fee2e2; color: #991b1b; padding: 0.2rem 0.6rem; border-radius: 20px; font-weight: 600;">{{ post.category }}</span>
+              
+              <h3 style="margin: 0.8rem 0 0.4rem; font-size: 1.2rem;">
+                <a href="{{ url_for('blog_detail', slug=post.slug) }}" style="color: #1e293b; text-decoration: none;">{{ post.title }}</a>
+              </h3>
+              
+              <p style="font-size: 0.8rem; color: #94a3b8; margin-bottom: 0.8rem;">Published on {{ post.created_at }}</p>
+
+              {% if post.image %}
+                <img src="{{ url_for('static', filename='uploads/' + post.image) }}" alt="{{ post.title }}" style="width: 100%; height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: 1rem;">
+              {% endif %}
+
+              <p style="color: #475569; font-size: 0.92rem; line-height: 1.5; margin-bottom: 1rem;">{{ post.summary }}</p>
+            </div>
+
+            <div style="margin-top: 1rem;">
+              <a href="{{ url_for('blog_detail', slug=post.slug) }}" style="color: #b91c1c; font-weight: 600; text-decoration: none; font-size: 0.9rem;">Read Full Article →</a>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <div style="text-align: center; padding: 4rem 1rem; color: #64748b;">
+        <p style="font-size: 1.1rem;">No blog posts available yet.</p>
+      </div>
+    {% endif %}
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('education') }}">Education</a></li>
+        <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+        <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+        <li><a href="{{ url_for('personal_information') }}">About</a></li>
+      </ul>
+      <p class="footer-copy">&copy; 2026 Ye Kyaw Tun.</p>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

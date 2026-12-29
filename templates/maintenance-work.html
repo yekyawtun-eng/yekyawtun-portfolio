@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maintenance Work — Ye Kyaw Tun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Ye Kyaw Tun</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="work gallery.html" class="active">Experience</a></li>
+      <li><a href="skill.html">Practice Projects</a></li>
+      <li><a href="blog-list.html">Blog</a></li> 
+      <li><a href="personal-information.html">About </a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <h1>Maintenance Work</h1>
+  <p>Bearing replacement and preventive maintenance activities</p>
+</div>
+
+<div class="project-section">
+  <div class="project-subtitle">Replacing the Bearing of the Motor</div>
+  <p class="project-desc">The bearings were damaged, so we replaced them with new ones to restore optimal motor performance.</p>
+  <div class="project-img-grid">
+    <div class="project-img-wrap fade-in"><img src="/static/images/maintenance-1.jpg" alt="Motor Bearing Replacement 1" data-lightbox></div>
+    <div class="project-img-wrap fade-in"><img src="/static/images/maintenance-2.jpg" alt="Motor Bearing Replacement 2" data-lightbox></div>
+    <div class="project-img-wrap fade-in"><img src="/static/images/maintenance-3.jpg" alt="Motor Bearing Replacement 3" data-lightbox></div>
+  </div>
+
+  <div class="project-subtitle">Replacing the Bearing of the Bearing Case</div>
+  <p class="project-desc">The bearing case bearings were also damaged and required replacement with new components.</p>
+  <div class="project-img-grid">
+    <div class="project-img-wrap fade-in"><img src="/static/images/change-bearing-1.jpg" alt="Bearing Case Replacement 1" data-lightbox></div>
+    <div class="project-img-wrap fade-in"><img src="/static/images/change-bearing-2.jpg" alt="Bearing Case Replacement 2" data-lightbox></div>
+    <div class="project-img-wrap fade-in"><img src="/static/images/change-bearing-3.jpg" alt="Bearing Case Replacement 3" data-lightbox></div>
+  </div>
+
+  <div style="margin-top:2rem">
+    <a href="{{ url_for('work_gallery') }}" class="btn-outline"><i class="fa-solid fa-arrow-left"></i> Back</a>
+  </div>
+</div>
+
+<div class="lightbox" role="dialog" aria-modal="true">
+  <button class="lightbox-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <img class="lightbox-img" src="" alt="Project image">
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About </a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Ye Kyaw Tun.</p>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

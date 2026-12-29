@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education — Ye Kyaw Tun</title>
+  <meta name="description" content="Academic certificates, degree records and marks of Ye Kyaw Tun, Mechanical Engineer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="{{ url_for('home') }}" class="nav-logo">Ye Kyaw Tun</a>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}" class="active">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <h1>Education</h1>
+  <p>Academic certificates and records from my educational journey</p>
+</div>
+
+<!-- Academic Degree Certificates -->
+<section class="cert-img-section">
+  <div class="section-inner">
+    <span class="section-tag">Degrees</span>
+    <h2 class="section-title">Academic <span>Certificates</span></h2>
+    <div class="section-line"></div>
+    <p style="color:var(--text-muted);margin-bottom:1.5rem;font-size:.9rem">
+      <i class="fa-solid fa-hand-pointer" style="color:var(--accent);margin-right:.4rem"></i>Click any image to view full size
+    </p>
+    <div class="cert-img-grid">
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/B.E (Mechanical).jpg" alt="Bachelor of Engineering in Mechanical" data-lightbox>
+        <div class="cert-img-card-body">
+          <div class="cert-img-card-title">Bachelor of Engineering — Mechanical</div>
+        </div>
+      </div>
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/ye_kyaw_tun_B-Tech.jpg" alt="Bachelor of Technology" data-lightbox>
+        <div class="cert-img-card-body">
+          <div class="cert-img-card-title">Bachelor of Technology</div>
+        </div>
+      </div>
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/ye_kyaw_tun_A-GTI.jpg" alt="A.G.T.I Certificate" data-lightbox>
+        <div class="cert-img-card-body">
+          <div class="cert-img-card-title">A.G.T.I Certificate</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Year Score Sheets -->
+<section class="cert-img-section" style="background:white;padding-top:1.5rem">
+  <div class="section-inner">
+    <span class="section-tag">Academic Records</span>
+    <h2 class="section-title">Year-by-Year <span>Score Sheets</span></h2>
+    <div class="section-line"></div>
+    <div class="cert-img-grid" style="grid-template-columns:repeat(auto-fill,minmax(180px,1fr))">
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/1-year.jpg" alt="First Year Score" data-lightbox style="height:260px">
+        <div class="cert-img-card-body"><div class="cert-img-card-title">First Year Score</div></div>
+      </div>
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/2-year.jpg" alt="Second Year Score" data-lightbox style="height:260px">
+        <div class="cert-img-card-body"><div class="cert-img-card-title">Second Year Score</div></div>
+      </div>
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/3-year.jpg" alt="Third Year Score" data-lightbox style="height:260px">
+        <div class="cert-img-card-body"><div class="cert-img-card-title">Third Year Score</div></div>
+      </div>
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/4-year.jpg" alt="Fourth Year Score" data-lightbox style="height:260px">
+        <div class="cert-img-card-body"><div class="cert-img-card-title">Fourth Year Score</div></div>
+      </div>
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/5-year.jpg" alt="Fifth Year Score" data-lightbox style="height:260px">
+        <div class="cert-img-card-body"><div class="cert-img-card-title">Fifth Year Score</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Matriculation -->
+<section class="cert-img-section" style="padding-top:1.5rem;padding-bottom:5rem">
+  <div class="section-inner">
+    <span class="section-tag">Secondary Education</span>
+    <h2 class="section-title">Matriculation <span>Results</span></h2>
+    <div class="section-line"></div>
+    <div class="cert-img-grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/graduate-high-school.jpg" alt="Matriculation Certificate" data-lightbox style="height:480px">
+        <div class="cert-img-card-body">
+          <div class="cert-img-card-title">Matriculation Certificate</div>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-top:.3rem">Passed March 2009</p>
+        </div>
+      </div>
+      <div class="cert-img-card fade-in">
+        <img src="/static/images/score-of-high-school.jpg" alt="Matriculation Score Sheet" data-lightbox style="height:480px">
+        <div class="cert-img-card-body">
+          <div class="cert-img-card-title">Matriculation Score Sheet</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" role="dialog" aria-modal="true">
+  <button class="lightbox-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <img class="lightbox-img" src="" alt="Full-size certificate">
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Ye Kyaw Tun.</p>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

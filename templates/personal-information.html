@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me — Ye Kyaw Tun</title>
+  <meta name="description" content="Personal background and career timeline of Ye Kyaw Tun, Mechanical Engineer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="{{ url_for('home') }}" class="nav-logo">Ye Kyaw Tun</a>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}" class="active">About</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <h1>About Me</h1>
+  <p>Get to know Ye Kyaw Tun — Mechanical Engineer & lifelong learner</p>
+</div>
+
+<!-- Personal Background -->
+<section>
+  <div class="section-inner">
+    <div class="about-grid fade-in">
+      <div class="about-photo">
+        <img src="/static/images/profile.png" alt="Ye Kyaw Tun">
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Personal Background</span>
+        <h2 class="section-title" style="margin-bottom:.75rem">Who <span>Am I?</span></h2>
+        <div class="section-line"></div>
+        <p>
+          My name is Ye Kyaw Tun, born in Hopin, Kachin State, Myanmar. I grew up as the youngest of five siblings in a close-knit family of seven, raised with deep family values by my father, U Tun Myint, a retired teacher, and my late mother, Daw Khin Nyunt. Growing up in a supportive household that instilled perseverance, integrity, and a continuous learning mindset laid the strong foundation for who I am today.
+        </p>
+        <p>
+          Driven by a strong passion for technical design and machinery, I pursued a degree in Mechanical Engineering at Government Technological College, Mohnyin, graduating in 2015. Shortly after completing my studies, I relocated to Yangon to launch my professional career. I began as a Sales Engineer at WinOSHE Services, delivering technical safety product presentations and organizing safety training programs.
+        </p>
+        <p>
+          To deepen my hands-on technical expertise, I transitioned into HSE and factory operations—serving as a SHEQ Officer at UPG Paints & Coating, where I coordinated OHSAS 18001 and ISO 14001 compliance, and later as HSE Manager at Myanmar I-Tex Garment, overseeing site compliance, safety specifications, and incident management across major standards like BSCI, WRAP, and OEKO-TEX.
+        </p>
+        <p>
+          Building on my solid industrial safety background, I advanced into core mechanical engineering at Kirin Engineering Company (Myanmar Branch) for nearly four years. As a Mechanical Engineer, I managed complex machinery installations, supplier teams, CAD drawing updates, maintenance manuals, and system commissioning to minimize equipment downtime.
+        </p>
+        <p>
+          Currently based in Hyogo, Japan, I work as an Elevator Engineer at Gonda Industrial Co., Ltd., specializing in full-scale elevator modernization, drive machine and gear replacement, control panel integration, hoisting rope installation, and safety system testing. Alongside my site engineering work, I actively expand my technical capabilities into BIM/MEP modeling with Revit, web application development using Python and Flask, and cloud VPS deployment—exploring Industrial IoT (IIoT) protocols like PyModbus and MQTT to bridge physical machinery with modern smart automation.
+        </p>
+        <p>
+          Thank you for taking the time to learn about my journey. I am driven by new challenges, adaptable to fast-evolving engineering environments, and eager to bring a blend of hands-on expertise and modern technical innovation to any forward-thinking team.
+        </p>
+        <div style="margin-top:1.5rem">
+          <a href="mailto:uyekyawtun@gmail.com" class="btn-primary" style="margin-right:.75rem">
+            <i class="fa-regular fa-envelope"></i> Contact Me
+          </a>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Ye Kyaw Tun.</p>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

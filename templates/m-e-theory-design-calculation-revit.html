@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M&amp;E Theory, Design &amp; BIM MEP Training — Ye Kyaw Tun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="{{ url_for('home') }}" class="nav-logo">Ye Kyaw Tun</a>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}" class="active">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="page-hero">
+  <h1>M&amp;E Theory, Design &amp; BIM MEP</h1>
+  <p>M&amp;E Theory, Design Calculation and BIM MEP Modeling Training — SG CAD Engineering Training Center</p>
+</div>
+<div class="cert-detail-section">
+  <div class="cert-detail-grid fade-in">
+    <div class="cert-detail-img" data-lightbox>
+      <img src="/static/images/m-e-sgcard.png" alt="M&E Theory, Design Calculation & BIM MEP Training Certificate">     
+    </div>
+    <div class="cert-detail-content">
+      <h3>Training Course Outline</h3>
+      <p>This comprehensive course covers mechanical and electrical engineering theory, design calculations, and BIM MEP modeling using Autodesk Revit for all M&amp;E services in multi-storey buildings.</p>
+      <p>Course outlines are as follows:</p>
+      <ul class="cert-detail-list">
+        <li>What is M&amp;E?</li>
+       <li>What is BIM &amp; Revit?</li>
+        <li>About Code of Practice, SS Code, BCA Submission &amp; Local Code</li>
+        <li>Theory and Design Calculation for M&amp;E Services:
+          <ol>
+            <li>ACMV (Air Conditioning and Mechanical Ventilation Services)</li>
+            <li>Electrical Services</li>
+            <li>Plumbing Services</li>
+            <li>Sanitary Services</li>
+            <li>Fire Protection Services</li>
+          </ol>
+        </li>
+        <li>Overview of Site</li>
+        <li>Overview of Coordination</li>
+        <li>Concept for M&amp;E Estimate</li>
+        <li>BIM Modeling for M&amp;E Services</li>
+      </ul>
+    </div>
+  </div>
+  <div><a href="{{ url_for('home') }}" class="btn-outline"><i class="fa-solid fa-arrow-left"></i> Back to Home</a></div>
+</div>
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li><li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Ye Kyaw Tun.</p>
+  </div>
+</footer>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

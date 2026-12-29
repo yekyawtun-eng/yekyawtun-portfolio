@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M&amp;E Working Drawing Training — Ye Kyaw Tun</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="{{ url_for('home') }}" class="nav-logo">Ye Kyaw Tun</a>
+    <ul class="nav-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li>
+      <li><a href="{{ url_for('education') }}" class="active">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li>
+      <li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="page-hero">
+  <h1>M&amp;E Working Drawing Training</h1>
+  <p>Mechanical &amp; Electrical Working Drawing Training Certificate — SNL Engineering Training Center</p>
+</div>
+<div class="cert-detail-section">
+  <div class="cert-detail-grid fade-in">
+    <div class="cert-detail-img" data-lightbox>
+      <img src="{{ url_for('static', filename='images/m-e-drawing.png') }}" alt="M&E Working Drawing Training Certificate">
+    </div>
+    <div class="cert-detail-content">
+      <h3>Training Course Outline</h3>
+      <p>This Mechanical and Electrical Working Drawing Training course at SNL Engineering Training Center covers comprehensive AutoCAD 2D drafting skills and M&amp;E services drawing for all building engineering disciplines.</p>
+      <p>Course outlines are as follows:</p>
+      <ul class="cert-detail-list">
+        <li>Principles of Building M&amp;E (all services) explanation</li>
+        <li>Basic commands &amp; usage of AutoCAD 2D / ISO Tools</li>
+        <li>Understanding M&amp;E services:
+          <ol>
+            <li>Plumbing &amp; Sanitary</li>
+            <li>Fire Fighting</li>
+            <li>ACMV</li>
+            <li>Electrical Services Drawing (with fundamental theory)</li>
+          </ol>
+        </li>
+        <li>Archi Cleaning Process</li>
+        <li>Creation of Template File</li>
+        <li>Usage of scale &amp; title block</li>
+        <li>Explanation of Architectural and Structural Drawing</li>
+        <li>M&amp;E Working Drawings:
+          <ol>
+            <li>Plan / Layout Drawings</li>
+            <li>Section Drawings</li>
+            <li>Schematic Drawings</li>
+            <li>Detail Drawings</li>
+            <li>Isometric Drawings</li>
+          </ol>
+        </li>
+        <li>Plot Style Creation</li>
+        <li>Printing the standard drawings</li>
+        <li>Exercises and Practices (based on standard projects)</li>
+      </ul>
+    </div>
+  </div>
+  <div><a href="{{ url_for('home') }}" class="btn-outline"><i class="fa-solid fa-arrow-left"></i> Back to Home</a></div>
+</div>
+<div class="lightbox" role="dialog" aria-modal="true">
+  <button class="lightbox-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <img class="lightbox-img" src="" alt="Certificate">
+</div>
+<footer>
+  <div class="footer-inner">
+    <ul class="footer-links">
+      <li><a href="{{ url_for('home') }}">Home</a></li><li><a href="{{ url_for('education') }}">Education</a></li>
+      <li><a href="{{ url_for('work_gallery') }}">Experience</a></li><li><a href="{{ url_for('skills') }}">Practice Projects</a></li>
+      <li><a href="{{ url_for('blog_list') }}">Blog</a></li>
+      <li><a href="{{ url_for('personal_information') }}">About</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Ye Kyaw Tun.</p>
+  </div>
+</footer>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
